@@ -21,5 +21,24 @@ First we will start with installing Swift. In this case I take Ubuntu as a examp
 > wget https://swift.org/builds/swift-5.0-release/ubuntu1604/swift-5.0-RELEASE/swift-5.0-RELEASE-ubuntu18.04.tar.gz
 
 4. Add Swift to the Toolchain so you can use Swift system wide
-> export PATH=swift-4.0-RELEASE-ubuntu16.04/usr/bin:"${PATH}"
+> export PATH=swift-5.0-RELEASE-ubuntu18.04/usr/bin:"${PATH}"
 
+5. Add Swift to the bashrc
+> export PATH=swift-5.0-RELEASE-ubuntu18.04/usr/bin:"${PATH}"
+
+## Installing the Vapor Framework
+
+1. Download the Vapor framework
+> curl -sL apt.vapor.sh -o apt.vapor.sh
+
+2. Execute the script
+> bash ./apt.vapor.sh
+
+3. Install Vapor
+> sudo apt-get install vapor
+
+4. Verify if Vapor is installed right
+> curl -sL check.vapor.sh -o check.vapor.sh
+> bash ./check.vapor.sh
+
+Now Vapor is completely installed. 
