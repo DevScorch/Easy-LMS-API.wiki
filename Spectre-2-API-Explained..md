@@ -12,3 +12,10 @@ First we will start with installing Swift. In this case I take Ubuntu as a examp
 
 1. Update your ubuntu system
 > sudo apt-get update
+
+2. Install some Swift prerequisites and python 2.7
+> sudo apt-get install clang libicu-dev libpython2.7
+
+3. Install the latest swift compiler
+
+> wget https://swift.org/builds/swift-5.0-release/ubuntu1604/swift-5.0-RELEASE/swift-5.0-RELEASE-ubuntu18.04.tar.gz
