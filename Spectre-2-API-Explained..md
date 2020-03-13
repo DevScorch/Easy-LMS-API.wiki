@@ -19,3 +19,7 @@ First we will start with installing Swift. In this case I take Ubuntu as a examp
 3. Install the latest swift compiler
 
 > wget https://swift.org/builds/swift-5.0-release/ubuntu1604/swift-5.0-RELEASE/swift-5.0-RELEASE-ubuntu18.04.tar.gz
+
+4. Add Swift to the Toolchain so you can use Swift system wide
+> export PATH=swift-4.0-RELEASE-ubuntu16.04/usr/bin:"${PATH}"
+
